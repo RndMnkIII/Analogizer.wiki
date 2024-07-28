@@ -1,0 +1,1 @@
+<img src="https://github.com/RndMnkIII/Analogizer/blob/main/img/logo_Analogizer-FPGA.png" width=10% height=10%/>
