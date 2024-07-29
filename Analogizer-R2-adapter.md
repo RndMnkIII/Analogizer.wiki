@@ -1,4 +1,3 @@
-## NEW: Analogizer R2 (Improved):
 ![ANALOGIZER R2](https://github.com/RndMnkIII/Analogizer/blob/main/img/1711795943821.jpg)
 ![ANALOGIZER R2](https://github.com/RndMnkIII/Analogizer/blob/main/img/1712216898707.jpg)
 * Includes support for SOG (SYNC ON GREEN), includes a switch to activate/deactivate this function:
