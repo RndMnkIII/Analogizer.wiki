@@ -1,15 +1,25 @@
-![ANALOGIZER R2](https://github.com/RndMnkIII/Analogizer/blob/main/img/1711795943821.jpg)
-![ANALOGIZER R2](https://github.com/RndMnkIII/Analogizer/blob/main/img/1712216898707.jpg)
+<p float="left">
+<img src="https://github.com/RndMnkIII/Analogizer/blob/main/img/1711795943821.jpg" width="400"  />
+<img src="https://github.com/RndMnkIII/Analogizer/blob/main/img/1712216898707.jpg" width="330"  />
+</p>
+
 * Includes support for SOG (SYNC ON GREEN), includes a switch to activate/deactivate this function:
 
-![SOG](https://github.com/RndMnkIII/Analogizer/blob/main/img/SOG.jpg)
+<p float="left">
+<img src="https://github.com/RndMnkIII/Analogizer/blob/main/img/SOG.jpg" width="400"  />
+</p>
 
  You must enable RGsB or YPbPr output in the core menu adapted to use Analogizer:
 
- ![video options](https://github.com/RndMnkIII/Analogizer/blob/main/img/ypbpr_video_options.jpg) 
- 
- Allows you to connect the adapter to a CRT or other type of TV that has a component video input (see photo):
- ![Component Video](https://github.com/RndMnkIII/Analogizer/blob/main/img/entrada_video_componentes.jpg)
+<p float="left">
+<img src="https://github.com/RndMnkIII/Analogizer/blob/main/img/ypbpr_video_options.jpg" width="400"  />
+</p>
+
+Allows you to connect the adapter to a CRT or other type of TV that has a component video input (see photo):
+
+<p float="left">
+<img src="https://github.com/RndMnkIII/Analogizer/blob/main/img/entrada_video_componentes.jpg" width="400"  />
+</p>
 
  And you can use a cable like this (VGA to component video):
 
