@@ -1,7 +1,7 @@
 DISCLAIMER: I am not responsible for your use of the adapter and any possible damage that may occur due to misuse or connection of unsupported adapters or controls. The adapter is designed to fit optimally with a standard Pocket configuration without the use of screen protectors or other accessories that could alter the thickness or other dimensions of the console. I am going to offer an alternative version of the adapter with a case adapted to a 0.3mm tempered glass sheet, I cannot be responsible for making more specific adjustments due to the great variety and thicknesses for this type of accessories for the Pocket, it is the responsibility It is up to the user to consider this before purchasing the Analogizer, depending on the design and thickness of the screen protector, it could result in the Adapter not being able to fit optimally or not fitting at all.
 
 <p float="left">
-  <img src="[/img1.png](https://github.com/RndMnkIII/Analogizer/blob/main/img/WARNING_HQ.png)" width="500" />
+  <img src="https://github.com/RndMnkIII/Analogizer/blob/main/img/WARNING_HQ.png" width="500" />
 </p>
 
 ### How to connect the Analogizer?
