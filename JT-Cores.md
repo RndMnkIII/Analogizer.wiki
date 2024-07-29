@@ -1,4 +1,4 @@
-To use @Jotego JT cores with Analogizer support, see instructions here:
+To use [@jotego](https://x.com/topapate) JT cores with Analogizer support, see instructions here:
 https://github.com/jotego/jtbin/wiki/Analogue-Pocket-Cores#using-analogizer-with-jt-cores
 
 I've created a windows executable from the Python script tool to generate the `crtcfg.bin` file for configurate the @Jotego JT cores for Analogizer that can be executed as standalone command line tool:
