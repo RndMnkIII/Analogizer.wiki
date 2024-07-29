@@ -1,1 +1,10 @@
-
+* [Analogizer‐FPGA](https://github.com/RndMnkIII/Analogizer/wiki/Analogizer%E2%80%90FPGA)
+* [Specifications](https://github.com/RndMnkIII/Analogizer/wiki/Specifications)
+* [Analogizer R2 adapter](https://github.com/RndMnkIII/Analogizer/wiki/Analogizer-R2-adapter)
+* [What do you need to use it?](https://github.com/RndMnkIII/Analogizer/wiki/What-do-you-need-to-use-it%3F)
+* [Native Game Controllers supported by Analogizer‐FPGA using SNAC adapters](https://github.com/RndMnkIII/Analogizer/wiki/Native-Game-Controllers-supported-by-Analogizer%E2%80%90FPGA-using-SNAC-adapters)
+* [How to use it?](https://github.com/RndMnkIII/Analogizer/wiki/How-to-use-it%3F)
+* [JT Cores](https://github.com/RndMnkIII/Analogizer/wiki/JT-Cores)
+* [List of cores with Analogizer support (non JT cores)](https://github.com/RndMnkIII/Analogizer/wiki/List-of-cores-with-Analogizer-support-(non-JT-cores))
+* [Thanks](https://github.com/RndMnkIII/Analogizer/wiki/Thanks)
+* [Acknowledge](https://github.com/RndMnkIII/Analogizer/wiki/Acknowledge)
