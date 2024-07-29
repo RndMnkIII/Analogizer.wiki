@@ -1,4 +1,4 @@
-* [Analogizer‐FPGA Wiki](https://github.com/RndMnkIII/Analogizer/wiki/Analogizer%E2%80%90FPGA-Wiki)
+* [Analogizer‐FPGA](https://github.com/RndMnkIII/Analogizer/wiki/Analogizer%E2%80%90FPGA-Wiki)
 * [Specifications](https://github.com/RndMnkIII/Analogizer/wiki/Specifications)
 * [Analogizer R2 adapter](https://github.com/RndMnkIII/Analogizer/wiki/Analogizer-R2-adapter)
 * [What do you need to use it?](https://github.com/RndMnkIII/Analogizer/wiki/What-do-you-need-to-use-it%3F)
