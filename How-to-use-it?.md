@@ -14,7 +14,10 @@ DISCLAIMER: I am not responsible for your use of the adapter and any possible da
 </p>
 
 2. Make sure the SNAC device configuration switch is in position A:
-![AB_SW](https://github.com/RndMnkIII/Analogizer/blob/main/img/ANALOGIZER_SWITCH_AB.jpg)
+
+<p float="left">
+  <img src="https://github.com/RndMnkIII/Analogizer/blob/main/img/ANALOGIZER_SWITCH_AB.jpg" width="400" />
+</p>
 
 3. Connect the VGA connector of the VGA to SCART adapter cable (see section What do you need to use it?) to the VGA port of the Analogizer.
 4. Connect the SNAC adapter cable chosen for the type of controller we want to use (DB15, NES, SNES, PCENGINE, PCENGINE MULTITAP) to the SNAC port. Previously we will have connected the game controller to the corresponding SNAC adapter:
