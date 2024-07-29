@@ -1,0 +1,31 @@
+## NEW: Analogizer R2 (Improved):
+![ANALOGIZER R2](https://github.com/RndMnkIII/Analogizer/blob/main/img/1711795943821.jpg)
+![ANALOGIZER R2](https://github.com/RndMnkIII/Analogizer/blob/main/img/1712216898707.jpg)
+* Includes support for SOG (SYNC ON GREEN), includes a switch to activate/deactivate this function:
+
+![SOG](https://github.com/RndMnkIII/Analogizer/blob/main/img/SOG.jpg)
+
+ You must enable RGsB or YPbPr output in the core menu adapted to use Analogizer:
+
+ ![video options](https://github.com/RndMnkIII/Analogizer/blob/main/img/ypbpr_video_options.jpg) 
+ 
+ Allows you to connect the adapter to a CRT or other type of TV that has a component video input (see photo):
+ ![Component Video](https://github.com/RndMnkIII/Analogizer/blob/main/img/entrada_video_componentes.jpg)
+
+ And you can use a cable like this (VGA to component video):
+
+![VGA to Component Video Cable](https://github.com/RndMnkIII/Analogizer/blob/main/img/VGA_TO_COMPONENT_VIDEO_CABLE.png).
+
+* New case design with two tab options (for Pocket without tempered glass screen protector or for Pocket with tempered glass screen protector).
+  
+For output Y/C and composite video you need to select in Pocket's Menu: `Analogizer Video Out > Y/C NTSC` or `Analogizer Video Out > Y/C NTSC,Pocket OFF`. You can tune the phase accumulator
+with `Chroma Add` and `Chroma Multiply` sliders adjusting values between 0 and 31. Normally it is not necessary to modify the value of these settings.
+
+For output Scandoubler SVGA video you need to select in Pocket's Menu: `Analogizer Video Out > Scandoubler RGBHV`.
+
+You will need to connect an active VGA to Y/C adapter to the VGA port (the 5V power is provided by VGA pin 9). I'll recomend one of these (active):
+* [MiSTerAddons - Active Y/C Adapter](https://misteraddons.com/collections/parts/products/yc-active-encoder-board/)
+* [MikeS11 Active VGA to Composite / S-Video](https://ultimatemister.com/product/mikes11-active-composite-svideo/)
+* [Active VGA->Composite/S-Video adapter](https://antoniovillena.com/product/mikes1-vga-composite-adapter/)
+
+Using another type of Y/C adapter not tested to be used with Analogizer will not receive official support.
