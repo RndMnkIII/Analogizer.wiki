@@ -8,9 +8,9 @@ DISCLAIMER: I am not responsible for your use of the adapter and any possible da
 1. Insert the Analogizer as seen in the image, matching the end of the cartridge with the cartridge port of the Analogue Pocket. It should fit completely and without being twisted. The anchors on the front must fit into the top edge of the Pocket:
 
 <p float="left">
- <img src="https://github.com/RndMnkIII/Analogizer/blob/main/img/1710557132168.jpg" width="400" />
-<img src="https://github.com/RndMnkIII/Analogizer/blob/main/img/INSERT1.jpg" width="400" />
-<img src="https://github.com/RndMnkIII/Analogizer/blob/main/img/INSERT2.jpg" width="400" />
+<img src="https://github.com/RndMnkIII/Analogizer/blob/main/img/1710557132168.jpg" width="300" />
+<img src="https://github.com/RndMnkIII/Analogizer/blob/main/img/INSERT1.jpg" width="300" />
+<img src="https://github.com/RndMnkIII/Analogizer/blob/main/img/INSERT2.jpg" width="300" />
 </p>
 
 2. Make sure the SNAC device configuration switch is in position A:
