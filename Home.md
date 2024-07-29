@@ -8,6 +8,7 @@
 * [List of cores with Analogizer support (non JT cores)](https://github.com/RndMnkIII/Analogizer/wiki/List-of-cores-with-Analogizer-support-(non-JT-cores))
 * [Thanks](https://github.com/RndMnkIII/Analogizer/wiki/Thanks)
 * [Acknowledge](https://github.com/RndMnkIII/Analogizer/wiki/Acknowledge)
+* [Social networks and interest groups](https://github.com/RndMnkIII/Analogizer/wiki/Social-networks-and-interest-groups)
 
 
 
