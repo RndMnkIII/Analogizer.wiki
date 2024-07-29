@@ -33,8 +33,8 @@ In summary you will need:
 I have left a diagram and a plate design to make the harness or you can buy it in the online store:
 
 <p float="left">
-<img src="[/img1.png](https://github.com/RndMnkIII/Analogizer/blob/main/img/PCENGINE_CABLE_HARNESS.jpg)" width="400" />
-<img src="[/img1.png](https://github.com/RndMnkIII/Analogizer/blob/main/img/como_conectar_cable_harness.jpg)" width="400" />
+<img src="https://github.com/RndMnkIII/Analogizer/blob/main/img/PCENGINE_CABLE_HARNESS.jpg" width="400" />
+<img src="https://github.com/RndMnkIII/Analogizer/blob/main/img/como_conectar_cable_harness.jpg" width="400" />
 </p>
 
 [PCB Design](https://oshwlab.com/rndmnkiv/pcengine_cable_harness_snac)
