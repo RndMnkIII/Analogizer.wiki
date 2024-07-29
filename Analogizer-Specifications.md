@@ -1,6 +1,3 @@
-
-# Analogizer Specifications
-
 ## Hardware 
 * Based on the ADV7123 RGB DAC. It uses 6 bits per color component. It can output video signal with SOG. Supports video frequencies up to 140MHz. 
 * RGBS, RGsB, YPbPr, Y/C, RGBHV video output via VGA connector.
