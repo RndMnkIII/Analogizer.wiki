@@ -1,3 +1,12 @@
+## JT Sunset Riders works with Pocket Analogizer-FPGA
+
+<p float="left">
+  <img src="https://github.com/RndMnkIII/Analogizer/blob/main/img/sunset_raiders_captura.PNG" width="500" />
+</p>
+_Francisco Javier_
+`@javivi2097`
+https://youtu.be/X2RCZDv9-gs?si=GPCuetMU19OvbTGS
+
 ## FINALLY! A DAC for the Analogue Pocket! Analogizer FPGA for crispy analog video to a CRT AND MORE!
 
 <p float="left">
