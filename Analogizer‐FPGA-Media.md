@@ -3,6 +3,7 @@
 <p float="left">
   <img src="https://github.com/RndMnkIII/Analogizer/blob/main/img/sunset_raiders_captura.PNG" width="500" />
 </p>
+
 _Francisco Javier_
 `@javivi2097`
 https://youtu.be/X2RCZDv9-gs?si=GPCuetMU19OvbTGS
