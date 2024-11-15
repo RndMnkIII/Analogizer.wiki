@@ -1,6 +1,10 @@
 To use [@jotego](https://x.com/topapate) JT cores with Analogizer support, see instructions here:
 https://github.com/jotego/jtbin/wiki/Analogue-Pocket-Cores#using-analogizer-with-jt-cores
 
+If you don't want to generate the Analogizer profile with the supplied tool you can directly download your desired profile from this folder:
+
+You only need to rename the 'crtcfg.bin_XXX' downloaded file as 'crtcfg.bin' and copy it to the Pocket SD folder '/assets/jtpatreon/common' overwriting the configuration file for Analogizer if one already existed.
+
 I've created a windows executable from the Python script tool to generate the `crtcfg.bin` file for configurate the @Jotego JT cores for Analogizer that can be executed as standalone command line tool:
 https://github.com/RndMnkIII/Analogizer/blob/main/JT_cores_configurator/jt-crtcfg.exe
 
