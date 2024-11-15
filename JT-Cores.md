@@ -1,10 +1,12 @@
+The Analogizer support of the JT cores for Pocket differs from the cores adapted by me in that it does not use the Pocket menu system to configure options. It uses a single configuration file 'crtcfg.bin' which is stored in the SD card folder at '/Assets/jtpatreon/common' and is common for all JT cores.
+
 To use [@jotego](https://x.com/topapate) JT cores with Analogizer support, see instructions here:
 https://github.com/jotego/jtbin/wiki/Analogue-Pocket-Cores#using-analogizer-with-jt-cores
 
 If you don't want to generate the Analogizer JT profile with the supplied tool you can directly download your desired profile from this folder:
 https://github.com/RndMnkIII/Analogizer/blob/main/JT_cores_profiles
 
-There is a configuration file for each combination of video output mode and SNAC gamepad. You only need to rename the 'crtcfg.bin_XXX' downloaded file as 'crtcfg.bin' and copy it to the Pocket SD folder '/assets/jtpatreon/common' overwriting the configuration file for Analogizer if one already existed.
+There is a configuration file for each combination of video output mode and SNAC gamepad. You only need to rename the 'crtcfg.bin_XXX' downloaded file as 'crtcfg.bin' and copy it to the Pocket SD folder '/Assets/jtpatreon/common' overwriting the configuration file for Analogizer if one already existed.
 
 I've created a windows executable from the Python script tool to generate the `crtcfg.bin` file for configurate the @Jotego JT cores for Analogizer that can be executed as standalone command line tool:
 https://github.com/RndMnkIII/Analogizer/blob/main/JT_cores_configurator/jt-crtcfg.exe
