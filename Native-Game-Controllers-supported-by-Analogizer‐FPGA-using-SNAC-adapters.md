@@ -1,22 +1,22 @@
-* DB15: native NeoGeo controllers and arcade controllers with up to 6 action buttons following DB15 connection scheme.
+## DB15: native NeoGeo controllers and arcade controllers with up to 6 action buttons following DB15 connection scheme.
 
 ![SNAC DB15 AV](https://github.com/RndMnkIII/Analogizer/blob/main/img/SNAC_DB15_Antonio_Villena.jpg)
 ![SNAC DB15 UM](https://github.com/RndMnkIII/Analogizer/blob/main/img/SNAC_DB15_Splitter_UltimateMister.png)
 
-* NES: native controller for the NES console.
+## NES: native controller for the NES console.
 
 ![SNAC NES AV](https://github.com/RndMnkIII/Analogizer/blob/main/img/SNAC_NES_Splitter_Antonio_Villena.jpg)
 
-* SNES: native controller of the SNES console.
+## SNES: native controller of the SNES console.
 
 ![SNAC NES AV](https://github.com/RndMnkIII/Analogizer/blob/main/img/ultimate_mister_snes_snac.png)
 
 I have created this document where I will add the devices tested by users and their degree of compatibility:
 https://docs.google.com/spreadsheets/d/10iuDrmut3mm6FIIGvGas8eOBX_8D-Txi52ibHLDFC5w/edit?usp=sharing
 
-* PCENGINE 2btn: native two-button controller for the TurboGrafx/PCEngine console (requires a specific harness for use with the Analogizer).
-* PCENGINE 6btn: native six-button controller for the TurboGrafx/PCEngine console (requires a specific harness for use with the Analogizer).
-* PCENGINE Multitap: 5-port multitap adapter. Only supports 2-button controls (requires a specific harness for use with the Analogizer).
+## PCENGINE 2btn: native two-button controller for the TurboGrafx/PCEngine console (requires a specific harness for use with the Analogizer).
+## PCENGINE 6btn: native six-button controller for the TurboGrafx/PCEngine console (requires a specific harness for use with the Analogizer).
+## PCENGINE Multitap: 5-port multitap adapter. Only supports 2-button controls (requires a specific harness for use with the Analogizer).
   
 ![SNAC PCENGINE AV](https://github.com/RndMnkIII/Analogizer/blob/main/img/SNAC_PCEngine_Antonio_Villena.jpg)
 
@@ -27,3 +27,11 @@ I also recommend this type of SNAC adapter from Ultimate MiSTer which is very co
 </p>
 
 https://ultimatemister.com/product/ultimate-snac-mini-hdmi/
+
+## PSX Dual Shock/ Dual Shock 2 Native controllers:
+You can use it with this SNAC adapters:
+
+https://misterfpga.co.uk/product/mister-snac-playstation-psx-adapter/
+
+https://manuferhi.com/p/mister-snac-playstation-adapter
+
