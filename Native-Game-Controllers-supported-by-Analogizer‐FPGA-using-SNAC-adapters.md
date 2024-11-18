@@ -35,3 +35,7 @@ https://misterfpga.co.uk/product/mister-snac-playstation-psx-adapter/
 
 https://manuferhi.com/p/mister-snac-playstation-adapter
 
+https://ultimatemister.com/product/ultimate-snac-psx/
+
+https://misteraddons.com/es/products/snax?_pos=3&_sid=319323043&_ss=r
+
