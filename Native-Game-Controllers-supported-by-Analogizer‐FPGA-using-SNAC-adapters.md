@@ -1,5 +1,4 @@
-## PSX DUAL SHOCK (DS)/DS2: native Playstation Dual Shock/ Dual Shock 2 game controllers. Can be used the dual analog sticks, both in analog mode or
-emulating DPAD.
+## PSX DUAL SHOCK (DS)/DS2: native `Playstation Dual Shock/Dual Shock 2` game controllers. Can be used the dual analog sticks, both in analog mode or emulating DPAD.
 
 ## DB15: native NeoGeo controllers and arcade controllers with up to 6 action buttons following DB15 connection scheme.
 
