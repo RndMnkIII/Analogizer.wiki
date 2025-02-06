@@ -1,6 +1,6 @@
 # PSX DUAL SHOCK (DS)/DS2: 
 Native `Playstation Dual Shock/Dual Shock 2` game controllers. Can be used the dual analog sticks, both in analog mode or emulating DPAD.Support for this controller is not available on all cores, it is being introduced little by little. Consult each core's Readme for specific support. You can use any SNAC PSX adapter you already have or this one sold through the Analogizer online store: 
-![PSX SNAC + Cable](https://analogizer-fpga.com/products/psx-snac-adapter-usb-3-type-a-male-female-cable)
+[PSX SNAC + Cable](https://analogizer-fpga.com/products/psx-snac-adapter-usb-3-type-a-male-female-cable)
 
 # DB15:
 Native NeoGeo controllers and arcade controllers with up to 6 action buttons following DB15 connection scheme.
