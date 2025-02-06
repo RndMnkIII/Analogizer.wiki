@@ -2,7 +2,7 @@
 |-----------------------------------------------------------|:--------------:|-----------------|----------------------------|---------------------------|
 | https://github.com/jotego/jtcores                         | check online   | JT Config File  | DB15,NES,SNES,PCEngine     | RGBS,RGsB,YPbPr,Y/C,RGBHV |
 | https://github.com/RndMnkIII/Analogizer-Amiga             |     0.3.2      | Analogizer File | DB15,NES,SNES,PCEngine,PSX | RGBS,RGsB,YPbPr,Y/C,RGBHV |
-| https://github.com/RndMnkIII/Analogizer_Mazamars312_Neogeo|     1.1.3      | Config File     | DB15,NES,SNES,PCEngine,PSX | RGBS,RGsB,YPbPr,Y/C,RGBHV |
+| https://github.com/RndMnkIII/Analogizer_Mazamars312_Neogeo|     1.1.3      | Analogizer File | DB15,NES,SNES,PCEngine,PSX | RGBS,RGsB,YPbPr,Y/C,RGBHV |
 |                                                           |                |                 |                            |                           |
 |                                                           |                |                 |                            |                           |
 |                                                           |                |                 |                            |                           |
