@@ -1,4 +1,5 @@
 * [Analogizer‐FPGA](https://github.com/RndMnkIII/Analogizer/wiki/Analogizer%E2%80%90FPGA)
+* [Supported Cores](https://github.com/RndMnkIII/Analogizer/wiki/Supported-Cores-and-How-to-Configure-Them)
 * [Analogizer‐FPGA Pros and Contras](https://github.com/RndMnkIII/Analogizer/wiki/Analogizer%E2%80%90FPGA-Pros-and-Contras)
 * [Analogizer‐FPGA Media](https://github.com/RndMnkIII/Analogizer/wiki/Analogizer%E2%80%90FPGA-Media)
 * [Analogizer Specifications](https://github.com/RndMnkIII/Analogizer/wiki/Analogizer-Specifications)
