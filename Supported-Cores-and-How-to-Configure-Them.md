@@ -19,9 +19,13 @@
 
 # JT Config File
 Uses [Pupdate](https://github.com/mattpannella/pupdate) utility to create `crtcfg.bin` file stored in `Assets/jtpatreon/common` folder. The settings stored in this file are shared between all JT core.
+Pupdate settings:
+`Pocket Setup>Analogizer Config>JT Analogizer Config`
 
 # Analogizer File
-Uses [Pupdate](https://github.com/mattpannella/pupdate) utility to create `analogizer.bin` file stored in `Assets/analogizer/common` folder. The settings storeD in this file are shared between all standard cores (non-JT).
+Uses [Pupdate](https://github.com/mattpannella/pupdate) utility to create `analogizer.bin` file stored in `Assets/analogizer/common` folder. The settings stored in this file are shared between all standard cores (non-JT). 
+Pupdate settings:
+`Pocket Setup>Analogizer Config>Standard Analogizer Config`
 
 # Pocket Menu
 Use the Pocket's per Core own menu to display and select options.
