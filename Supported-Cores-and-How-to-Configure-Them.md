@@ -28,4 +28,4 @@ Pupdate settings:
 `Pocket Setup>Analogizer Config>Standard Analogizer Config`
 
 # Pocket Menu
-Use the Pocket's per Core own menu to display and select options. Uses the Analogue firmware facilities to store the settings per core, don't uses the `analogizer.bin` file.
+Uses the Pocket's per Core own menu to display and select options. Uses the Analogue firmware facilities to store the settings per core, don't uses the `analogizer.bin` file.
