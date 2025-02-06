@@ -47,8 +47,9 @@ I also recommend this type of SNAC adapter from Ultimate MiSTer which is very co
 
 https://ultimatemister.com/product/ultimate-snac-mini-hdmi/
 
-## PSX Dual Shock/ Dual Shock 2 Native controllers:
+# PSX Dual Shock/ Dual Shock 2 Native controllers:
 You can use it with this SNAC adapters:
+
 https://analogizer-fpga.com/products/psx-snac-adapter-usb-3-type-a-male-female-cable
 
 https://misterfpga.co.uk/product/mister-snac-playstation-psx-adapter/
