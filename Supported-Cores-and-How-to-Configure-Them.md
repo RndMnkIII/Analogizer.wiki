@@ -24,4 +24,4 @@ Uses [Pupdate](https://github.com/mattpannella/pupdate) utility to create `crtcf
 Uses [Pupdate](https://github.com/mattpannella/pupdate) utility to create `analogizer.bin` file stored in `Assets/analogizer/common` folder. The settings storeD in this file are shared between all standard cores (non-JT).
 
 # Pocket Menu
-Use the Pocket's own menu to display and select options. This is done for each core.
+Use the Pocket's per Core own menu to display and select options.
