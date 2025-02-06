@@ -16,12 +16,12 @@
 | https://github.com/RndMnkIII/Analogizer-Pocket-Alpha-Mission     |      1.1       | Pocket Menu     | DB15,NES,SNES,PCEngine     | RGBS,RGsB,YPbPr            |
 | https://github.com/RndMnkIII/openfpga-NES-Analogizer             |     1.0.1      | Pocket Menu     | DB15,NES,SNES,PCEngine     | RGBS,RGsB,YPbPr,Y/C,RGBHV  |
 
-[An Internal Link to a Section Heading](/guides/content/editing-an-existing-page#modifying-front-matter)
+[JT Config File](https://github.com/RndMnkIII/Analogizer/wiki/Supported-Cores-and-How-to-Configure-Them#jt-config-file)
 # JT Config File
 Uses Pupdate utility to create `crtcfg.bin` file stored in `Assets/jtpatreon/common` folder. The settings stored in this file are shared between all JT core.
-
+[Analogizer File](https://github.com/RndMnkIII/Analogizer/wiki/Supported-Cores-and-How-to-Configure-Them#analogizer-file)
 # Analogizer File
 Uses Pupdate utility to create `analogizer.bin` file stored in `Assets/analogizer/common` folder. The settings storeD in this file are shared between all standard cores (non-JT).
-
+[Pocket Menu](https://github.com/RndMnkIII/Analogizer/wiki/Supported-Cores-and-How-to-Configure-Them#pocket-menu)
 # Pocket Menu
 Use the Pocket's own menu to display and select options. This is done for each core.
