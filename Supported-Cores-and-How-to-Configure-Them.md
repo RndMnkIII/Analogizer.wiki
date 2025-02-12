@@ -1,6 +1,7 @@
 | Core Repository                                                  | Latest Release | Config. Type    | Supported SNAC controllers | Supported Video output     |
 |------------------------------------------------------------------|:--------------:|-----------------|----------------------------|--------------------------- |
 | https://github.com/jotego/jtcores                                | check online   | [JT Config File](https://github.com/RndMnkIII/Analogizer/wiki/Supported-Cores-and-How-to-Configure-Them#jt-config-file)  | DB15,NES,SNES,PCEngine     | RGBS,RGsB,YPbPr,Y/C,RGBHV  |
+| https://github.com/RndMnkIII/openfpga-NES-Analogizer             |     1.0.2      | [Analogizer File](https://github.com/RndMnkIII/Analogizer/wiki/Supported-Cores-and-How-to-Configure-Them#pocket-menu)     | DB15,NES/Zapper,SNES,PCEngine | RGBS,RGsB,YPbPr,Y/C,RGBHV  |
 | https://github.com/RndMnkIII/Analogizer-Amiga                    |     0.3.2      | [Analogizer File](https://github.com/RndMnkIII/Analogizer/wiki/Supported-Cores-and-How-to-Configure-Them#analogizer-file) | DB15,NES,SNES,PCEngine,PSX | RGBS,RGsB,YPbPr,Y/C,RGBHV  |
 | https://github.com/RndMnkIII/Analogizer_Mazamars312_Neogeo_0.8.1 |     1.1.3      | [Analogizer File](https://github.com/RndMnkIII/Analogizer/wiki/Supported-Cores-and-How-to-Configure-Them#analogizer-file) | DB15,NES,SNES,PCEngine,PSX | RGBS,RGsB,YPbPr,Y/C,RGBHV  |
 | https://github.com/RndMnkIII/Analogizer_openFPGA-Genesis         |     1.0.3      | [Pocket Menu](https://github.com/RndMnkIII/Analogizer/wiki/Supported-Cores-and-How-to-Configure-Them#pocket-menu)     | DB15,NES,SNES,PCEngine,PSX | RGBS,RGsB,YPbPr,Y/C,RGBHV  |
@@ -14,7 +15,6 @@
 | https://github.com/RndMnkIII/Analogizer_openFPGA-Gauntlet        |     1.0.2      | [Pocket Menu](https://github.com/RndMnkIII/Analogizer/wiki/Supported-Cores-and-How-to-Configure-Them#pocket-menu)     | DB15,NES,SNES,PCEngine     | RGBS,RGsB,YPbPr,Y/C,RGBHV  |
 | https://github.com/RndMnkIII/arcade-irem_m92_Analogizer          |     1.0.2      | [Pocket Menu](https://github.com/RndMnkIII/Analogizer/wiki/Supported-Cores-and-How-to-Configure-Them#pocket-menu)     | DB15,NES,SNES,PCEngine     | RGBS,RGsB,YPbPr*,Y/C,RGBHV |
 | https://github.com/RndMnkIII/Analogizer-Pocket-Alpha-Mission     |      1.1       | [Pocket Menu](https://github.com/RndMnkIII/Analogizer/wiki/Supported-Cores-and-How-to-Configure-Them#pocket-menu)     | DB15,NES,SNES,PCEngine     | RGBS,RGsB,YPbPr            |
-| https://github.com/RndMnkIII/openfpga-NES-Analogizer             |     1.0.2      | [Analogizer File](https://github.com/RndMnkIII/Analogizer/wiki/Supported-Cores-and-How-to-Configure-Them#pocket-menu)     | DB15,NES/Zapper,SNES,PCEngine | RGBS,RGsB,YPbPr,Y/C,RGBHV  |
 
 
 # JT Config File
