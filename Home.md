@@ -9,7 +9,6 @@
 * [How to use it?](https://github.com/RndMnkIII/Analogizer/wiki/How-to-use-it%3F)
 * [Mounting Analogizer Case](https://github.com/RndMnkIII/Analogizer/wiki/Mounting-Analogizer-case)
 * [JT Cores](https://github.com/RndMnkIII/Analogizer/wiki/JT-Cores)
-* [List of cores with Analogizer support (non JT cores)](https://github.com/RndMnkIII/Analogizer/wiki/List-of-cores-with-Analogizer-support-(non-JT-cores))
 * [Thanks](https://github.com/RndMnkIII/Analogizer/wiki/Thanks)
 * [Acknowledge](https://github.com/RndMnkIII/Analogizer/wiki/Acknowledge)
 * [Social networks and interest groups](https://github.com/RndMnkIII/Analogizer/wiki/Social-networks-and-interest-groups)
