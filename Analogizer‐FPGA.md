@@ -6,6 +6,8 @@
 
 Analogizer-FPGA adapter for the Analogue Pocket portable FPGA system, uses the cartridge expansion port to output analog RGB (18bit) Sync video through a VGA port using ADV7123 DAC and connect native game controllers of different types (DB15, NES, SNES, PCEngine, PSX Classic and Dual Shock) using the SNAC interface via USB3 type A connector. The adapter is able to output component RGsB and YPrPb video using Sync On Green capabilities. Can output SVGA RGBHV video for the Scandoubler Mode. Using Mike Simone Active Y/C adapter can output SVideo and composite video in PAL and NTSC.
 
+Plesase check the wiki for supported SNAC devices, video cables and adapters before buy it.
+
 You can purchase the Analogizer-FPGA adapter in the online store:
 
 [https://www.analogizer-fpga.com](https://www.analogizer-fpga.com)
