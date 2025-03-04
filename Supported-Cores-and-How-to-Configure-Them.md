@@ -28,5 +28,9 @@ Uses [Pupdate](https://github.com/mattpannella/pupdate) utility to create `analo
 Pupdate settings:
 `Pocket Setup>Analogizer Config>Standard Analogizer Config`
 
+Also standalone command line utility [Analogizer Configurator](https://github.com/RndMnkIII/AnalogizerConfigurator) can also used, the distribution binary file is avalaible for Windows, OSX and Linux in x86 or arm flavours. The generated `analogizer.bin` must be stored in `Assets/analogizer/common` folder inside Pocket SD card.
+
+
+
 # Pocket Menu
 Uses the Pocket's per Core own menu to display and select options. Uses the Analogue firmware facilities to store the settings per core/arcade game, don't uses the `analogizer.bin` file.
