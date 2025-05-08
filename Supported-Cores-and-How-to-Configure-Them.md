@@ -1,6 +1,7 @@
 | Core Repository                                                  | Latest Release | Config. Type    | Supported SNAC controllers | Supported Video output     |
 |------------------------------------------------------------------|:--------------:|-----------------|----------------------------|--------------------------- |
 | https://github.com/jotego/jtcores                                | check online   | [JT Config File](https://github.com/RndMnkIII/Analogizer/wiki/Supported-Cores-and-How-to-Configure-Them#jt-config-file)  | DB15,NES,SNES,PCEngine     | RGBS,RGsB,YPbPr,Y/C,RGBHV  |
+| https://github.com/RndMnkIII/arcade-irem_m72_Analogizer          |     0.1.2      | [Analogizer File](https://github.com/RndMnkIII/Analogizer/wiki/Supported-Cores-and-How-to-Configure-Them#pocket-menu)     | DB15,NES,SNES,PCEngine,PSX | RGBS,RGsB,YPbPr,Y/C,RGBHV  |
 | https://github.com/RndMnkIII/Analogizer_openfpga-tecmo           |      2.1       | [Analogizer File](https://github.com/RndMnkIII/Analogizer/wiki/Supported-Cores-and-How-to-Configure-Them#pocket-menu)     | DB15,NES,SNES,PCEngine,PSX | RGBS,RGsB,YPbPr,Y/C,RGBHV  |
 | https://github.com/RndMnkIII/openfpga-NES-Analogizer             |     1.0.7      | [Analogizer File](https://github.com/RndMnkIII/Analogizer/wiki/Supported-Cores-and-How-to-Configure-Them#pocket-menu)     | DB15,NES/Zapper,SNES,PCEngine,PSX | RGBS,RGsB,YPbPr,Y/C,RGBHV  |
 | https://github.com/RndMnkIII/Analogizer-Amiga                    |     0.3.2      | [Analogizer File](https://github.com/RndMnkIII/Analogizer/wiki/Supported-Cores-and-How-to-Configure-Them#analogizer-file) | DB15,NES,SNES,PCEngine,PSX | RGBS,RGsB,YPbPr,Y/C,RGBHV  |
@@ -34,3 +35,8 @@ Also standalone command line utility [Analogizer Configurator](https://github.co
 
 # Pocket Menu
 Uses the Pocket's per Core own menu to display and select options. Uses the Analogue firmware facilities to store the settings per core/arcade game, don't uses the `analogizer.bin` file.
+
+
+
+
+https://github.com/RndMnkIII/arcade-irem_m72_Analogizer
