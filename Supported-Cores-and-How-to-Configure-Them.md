@@ -1,5 +1,6 @@
 | Core Repository                                                  | Latest Release | Config. Type    | Supported SNAC controllers | Supported Video output     |
 |------------------------------------------------------------------|:--------------:|-----------------|----------------------------|--------------------------- |
+| https://github.com/RndMnkIII/openfpga-SMS/tree/analogizer        |     0.5.0      | [Analogizer File](https://github.com/RndMnkIII/Analogizer/wiki/Supported-Cores-and-How-to-Configure-Them#pocket-menu)*    | DB15,NES,SNES,PCEngine,PSX,SEGA SMS & Genesis | RGBS,RGsB,YPbPr,Y/C,RGBHV  |
 | https://github.com/openfpgaOS/ScummVM                            |     1.0.5      | [Pocket Menu ](https://github.com/RndMnkIII/Analogizer/wiki/Supported-Cores-and-How-to-Configure-Them#pocket-menu)    |      PSX |                     RGBHV  |
 | https://github.com/obsidian-dot-dev/PocketTyrian                 |     0.9.1      | [Pocket Menu ](https://github.com/RndMnkIII/Analogizer/wiki/Supported-Cores-and-How-to-Configure-Them#pocket-menu)    | SNES,PSX | RGBS,RGsB,YPbPr,Y/C,RGBHV  |
 | https://github.com/thinkelastic/PocketDoom                       |     1.0.11     | [Pocket Menu ](https://github.com/RndMnkIII/Analogizer/wiki/Supported-Cores-and-How-to-Configure-Them#pocket-menu)    | SNES,PSX | RGBS,RGsB,YPbPr,Y/C,RGBHV  |
@@ -22,6 +23,8 @@
 | https://github.com/RndMnkIII/Analogizer_openFPGA-Gauntlet        |     1.0.2      | [Pocket Menu](https://github.com/RndMnkIII/Analogizer/wiki/Supported-Cores-and-How-to-Configure-Them#pocket-menu)     | DB15,NES,SNES,PCEngine     | RGBS,RGsB,YPbPr,Y/C,RGBHV  |
 | https://github.com/RndMnkIII/arcade-irem_m92_Analogizer          |     1.0.2      | [Pocket Menu](https://github.com/RndMnkIII/Analogizer/wiki/Supported-Cores-and-How-to-Configure-Them#pocket-menu)     | DB15,NES,SNES,PCEngine     | RGBS,RGsB,YPbPr*,Y/C,RGBHV |
 | https://github.com/RndMnkIII/Analogizer-Pocket-Alpha-Mission     |      1.1       | [Pocket Menu](https://github.com/RndMnkIII/Analogizer/wiki/Supported-Cores-and-How-to-Configure-Them#pocket-menu)     | DB15,NES,SNES,PCEngine     | RGBS,RGsB,YPbPr            |
+
+* SMS,Light Phaser and Genesis native game controllers support via Pocket menu SEGA SNAC options.
 
 
 # JT Config File
