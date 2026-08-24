@@ -1,7 +1,13 @@
 **Please read this before**:
 [Analogizer - Compatibility Device Table](https://t.co/8UEyy8XCcC)
 # SNAC PS/2 Keyboard & Mouse:
-Custom-designed SNAC adapter for the Analogizer that supports a PS/2 keyboard and mouse while allowing the simultaneous use of an NES/SNES controller or two DB15 NeoGeo controllers. This adapter is intended for use with the Blue212 SNAC voltage level converter.
+Custom-designed SNAC adapter for the Analogizer that supports a PS/2 keyboard and mouse while allowing the simultaneous use of an NES/SNES controller or two DB15 NeoGeo controllers. This adapter is intended for use with the Blue212 SNAC voltage level converter (adapter preview):
+<p float="left">
+  <img src="https://github.com/RndMnkIII/Analogizer/blob/main/img/[Captura de pantalla 2026-08-24 103251.png](https://github.com/RndMnkIII/Analogizer/blob/main/img/Captura%20de%20pantalla%202026-08-24%20103251.png)" width="500" />
+</p>
+<p float="left">
+  <img src="https://github.com/RndMnkIII/Analogizer/blob/main/img/[Captura de pantalla 2026-08-24 103532.png](https://github.com/RndMnkIII/Analogizer/blob/main/img/Captura%20de%20pantalla%202026-08-24%20103532.png)" width="500" />
+</p>
 
 # PSX DUAL SHOCK (DS)/DS2: 
 Native `Playstation Dual Shock/Dual Shock 2` game controllers. Can be used the dual analog sticks, both in analog mode or emulating DPAD.Support for this controller is not available on all cores, it is being introduced little by little. Consult each core's Readme for specific support. You can use any SNAC PSX adapter you already have or this one sold through the Analogizer online store: 
