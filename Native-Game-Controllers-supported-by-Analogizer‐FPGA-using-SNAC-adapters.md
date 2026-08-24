@@ -3,10 +3,10 @@
 # SNAC PS/2 Keyboard & Mouse:
 Custom-designed SNAC adapter for the Analogizer that supports a PS/2 keyboard and mouse while allowing the simultaneous use of an NES/SNES controller or two DB15 NeoGeo controllers. This adapter is intended for use with the Blue212 SNAC voltage level converter (adapter preview):
 <p float="left">
-  <img src="https://github.com/RndMnkIII/Analogizer/blob/main/img/[Captura de pantalla 2026-08-24 103251.png](https://github.com/RndMnkIII/Analogizer/blob/main/img/Captura%20de%20pantalla%202026-08-24%20103251.png)" width="500" />
+  <img src="https://github.com/RndMnkIII/Analogizer/blob/main/img/Captura de pantalla 2026-08-24 103251.png"  />
 </p>
 <p float="left">
-  <img src="https://github.com/RndMnkIII/Analogizer/blob/main/img/[Captura de pantalla 2026-08-24 103532.png](https://github.com/RndMnkIII/Analogizer/blob/main/img/Captura%20de%20pantalla%202026-08-24%20103532.png)" width="500" />
+  <img src="https://github.com/RndMnkIII/Analogizer/blob/main/img/Captura de pantalla 2026-08-24 103532.png"  />
 </p>
 
 # PSX DUAL SHOCK (DS)/DS2: 
