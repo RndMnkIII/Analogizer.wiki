@@ -1,5 +1,21 @@
 **Please read this before**:
 [Analogizer - Compatibility Device Table](https://t.co/8UEyy8XCcC)
+
+# SNAC N64:
+Supports up 4 N64 native game controllers. Controller Pak, Rumble Pak and Transer Pak under development. the [MIRLO 64](https://github.com/tortugaveloz/MIRLO64) core is the only one that supports this adapter.
+
+<p float="left">
+  <img src="https://github.com/RndMnkIII/Analogizer/blob/main/img/n64_controller.jpg"  />
+</p>
+<p float="left">
+  <img src="https://github.com/RndMnkIII/Analogizer/blob/main/img/blue212_N64_SNAC_assembly.png"  />
+</p>
+
+![Rumble Pak](https://github.com/RndMnkIII/Analogizer/blob/main/img/rumble_Pak.jpg)
+![Transfer Pak](https://github.com/RndMnkIII/Analogizer/blob/main/img/transfer_pak.jpg)
+![Controller Pak](https://github.com/RndMnkIII/Analogizer/blob/main/img/controller_pak.jpg)
+
+
 # SNAC PS/2 Keyboard & Mouse:
 Custom-designed SNAC adapter for the Analogizer that supports a PS/2 keyboard and mouse while allowing the simultaneous use of an NES/SNES controller or two DB15 NeoGeo controllers. This adapter is intended for use with the Blue212 SNAC voltage level converter (adapter preview):
 <p float="left">
