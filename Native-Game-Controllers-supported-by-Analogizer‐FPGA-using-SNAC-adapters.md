@@ -3,6 +3,7 @@
 
 # SNAC N64:
 Supports up 4 N64 native game controllers. Controller Pak, Rumble Pak and Transer Pak under development. the [MIRLO 64](https://github.com/tortugaveloz/MIRLO64) core is the only one that supports this adapter.
+Needs a N64 cable harness between the N64 SNAC adapter and Analogizer.
 
 <p float="left">
   <img src="https://github.com/RndMnkIII/Analogizer/blob/main/img/n64_controller.jpg"  />
@@ -11,9 +12,13 @@ Supports up 4 N64 native game controllers. Controller Pak, Rumble Pak and Transe
   <img src="https://github.com/RndMnkIII/Analogizer/blob/main/img/blue212_N64_SNAC_assembly.png"  />
 </p>
 
-![Rumble Pak](https://github.com/RndMnkIII/Analogizer/blob/main/img/rumble_Pak.jpg)
+![Rumble Pak]https://github.com/RndMnkIII/Analogizer/blob/main/docs/Harness%20infographic%20(EN)%401x.png
 ![Transfer Pak](https://github.com/RndMnkIII/Analogizer/blob/main/img/transfer_pak.jpg)
 ![Controller Pak](https://github.com/RndMnkIII/Analogizer/blob/main/img/controller_pak.jpg)
+
+You also can build your own cable harness following this [guide](https://github.com/RndMnkIII/Analogizer/blob/main/docs/Harness%20infographic%20(EN)%401x.png).
+
+The Gerber files also are [avalaible](https://github.com/RndMnkIII/Analogizer/tree/main/hardware/N64_harness) if you want to if you want to commission the design from a PCB manufacturer
 
 
 # SNAC PS/2 Keyboard & Mouse:
