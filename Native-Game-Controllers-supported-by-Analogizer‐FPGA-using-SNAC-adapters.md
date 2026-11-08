@@ -12,7 +12,7 @@ Needs a N64 cable harness between the N64 SNAC adapter and Analogizer.
   <img src="https://github.com/RndMnkIII/Analogizer/blob/main/img/blue212_N64_SNAC_assembly.png"  />
 </p>
 
-![Rumble Pak]https://github.com/RndMnkIII/Analogizer/blob/main/docs/Harness%20infographic%20(EN)%401x.png
+![Rumble Pak](https://github.com/RndMnkIII/Analogizer/blob/main/img/rumble_Pak.jpg)
 ![Transfer Pak](https://github.com/RndMnkIII/Analogizer/blob/main/img/transfer_pak.jpg)
 ![Controller Pak](https://github.com/RndMnkIII/Analogizer/blob/main/img/controller_pak.jpg)
 
