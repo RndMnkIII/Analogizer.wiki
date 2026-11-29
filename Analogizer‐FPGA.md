@@ -2,7 +2,7 @@
 <img src="https://github.com/RndMnkIII/Analogizer/blob/main/img/5791978881920208816%20(1).jpg" width="240"  />
 <img src="https://github.com/RndMnkIII/Analogizer/blob/main/img/5787170498528612521%20(2).jpg" width="420"  />
 <img src="https://github.com/RndMnkIII/Analogizer/blob/main/img/1713608049392.jpg" width="240"  />
-<img src="https://github.com/RndMnkIII/Analogizer/blob/main/img/1719057492224.jpg" width="420"  />
+<img src="https://github.com/RndMnkIII/Analogizer/blob/main/img/1719057492224.jpg" width="640"  />
 <img src="https://github.com/RndMnkIII/Analogizer/blob/main/img/cps1_analogizer.jpg" width="185"  />
 </p>
 
