@@ -24,6 +24,9 @@ The Gerber files also are [avalaible](https://github.com/RndMnkIII/Analogizer/tr
 # SNAC PS/2 Keyboard & Mouse:
 Custom-designed SNAC adapter for the Analogizer that supports a PS/2 keyboard and mouse while allowing the simultaneous use of an NES/SNES controller or two DB15 NeoGeo controllers. This adapter is intended for use with the Blue212 SNAC voltage level converter (adapter preview):
 <p float="left">
+  <img src="https://github.com/RndMnkIII/Analogizer/blob/main/img/PS%202%20SNAC%20infographic%20(EN)%401x.png"  />
+</p>
+<p float="left">
   <img src="https://github.com/RndMnkIII/Analogizer/blob/main/img/Captura de pantalla 2026-08-24 103251.png"  />
 </p>
 <p float="left">
