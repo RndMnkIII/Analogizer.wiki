@@ -2,7 +2,7 @@
 [Analogizer - Compatibility Device Table](https://t.co/8UEyy8XCcC)
 
 # SNAC N64:
-Supports up 4 N64 native game controllers. Controller Pak, Rumble Pak and Transer Pak under development. the [MIRLO 64](https://github.com/tortugaveloz/MIRLO64) core is the only one that supports this adapter.
+Supports up 4 N64 native game controllers. Controller Pak, Rumble Pak and Transer Pak under development. The [MIRLO 64](https://github.com/tortugaveloz/MIRLO64) core supports up to 4 N64 controllers natively. Many other cores read N64 controllers as generic SNAC pads for one or two players (see [Supported Cores](https://github.com/RndMnkIII/Analogizer/wiki/Supported-Cores-and-How-to-Configure-Them)).
 Needs a [N64 cable harness ](https://analogizer-fpga.com/en/products/n64-snac-cable-harness-for-analogizer)between the N64 SNAC adapter and Analogizer.
 
 <p float="left">
